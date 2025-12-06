@@ -1,0 +1,56 @@
+@import './AdminDashboard.css'; /* reuse all admin styles */
+
+/* Tabs override for clear all button */
+.admin-tab.btn-clear {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  color: white;
+}
+
+/* Recruiter-specific cards */
+.recruiter-card {
+  padding: 1.5rem;
+  border: 1px solid #f1f3f4;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.edit-interview-form input {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 0.5rem;
+}
+
+.edit-interview-form button {
+  margin-right: 0.5rem;
+}
+
+/* Buttons in recruiter cards */
+.btn-save {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+}
+
+.btn-cancel {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-edit {
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .recruiter-card {
+    padding: 1rem;
+  }
+
+  .edit-interview-form input {
+    margin-bottom: 1rem;
+  }
+}

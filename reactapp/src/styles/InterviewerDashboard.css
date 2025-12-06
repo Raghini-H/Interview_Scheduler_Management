@@ -1,0 +1,17 @@
+/* Import all admin styles */
+@import './AdminDashboard.css';
+
+/* Only override / add interviewer-specific styles */
+
+.interviewer-card {
+  border: 1px solid #f1f3f4;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #fdfdfd;
+}
+
+.btn-clear {
+  background: linear-gradient(135deg, #dc3545 0%, #c82333 100%);
+  color: white;
+}

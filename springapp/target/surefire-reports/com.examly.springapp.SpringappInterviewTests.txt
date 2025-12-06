@@ -1,0 +1,14 @@
+-------------------------------------------------------------------------------
+Test set: com.examly.springapp.SpringappInterviewTests
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 3.792 s <<< FAILURE! - in com.examly.springapp.SpringappInterviewTests
+com.examly.springapp.SpringappInterviewTests.SpringBoot_DevelopCoreAPIsAndBusinessLogic_test_Add_Interview  Time elapsed: 0.093 s  <<< ERROR!
+org.springframework.web.util.NestedServletException: Request processing failed; nested exception is org.springframework.orm.jpa.JpaSystemException: could not execute statement; nested exception is org.hibernate.exception.GenericJDBCException: could not execute statement
+	at com.examly.springapp.SpringappInterviewTests.SpringBoot_DevelopCoreAPIsAndBusinessLogic_test_Add_Interview(SpringappInterviewTests.java:39)
+Caused by: org.springframework.orm.jpa.JpaSystemException: could not execute statement; nested exception is org.hibernate.exception.GenericJDBCException: could not execute statement
+	at com.examly.springapp.SpringappInterviewTests.SpringBoot_DevelopCoreAPIsAndBusinessLogic_test_Add_Interview(SpringappInterviewTests.java:39)
+Caused by: org.hibernate.exception.GenericJDBCException: could not execute statement
+	at com.examly.springapp.SpringappInterviewTests.SpringBoot_DevelopCoreAPIsAndBusinessLogic_test_Add_Interview(SpringappInterviewTests.java:39)
+Caused by: java.sql.SQLException: Field 'created_date' doesn't have a default value
+	at com.examly.springapp.SpringappInterviewTests.SpringBoot_DevelopCoreAPIsAndBusinessLogic_test_Add_Interview(SpringappInterviewTests.java:39)
+
