@@ -1,3 +1,5 @@
 node_modules/
 reactapp/node_modules/
 springapp/node_modules/
+reactapp/build/
+springapp/target/
